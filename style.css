@@ -1,0 +1,46 @@
+/* ============================================
+   Only the styling Bootstrap does NOT provide.
+   Everything else (colors, spacing, buttons,
+   grid, forms) comes from Bootstrap classes
+   directly in index.html.
+   ============================================ */
+
+body {
+  background-color: #f4f6f9;
+}
+
+/* dashed border isn't a native Bootstrap utility */
+.border-dashed {
+  border-style: dashed !important;
+}
+
+#dropZone.dragover {
+  background-color: #eef4ff;
+  border-color: #0d6efd !important;
+}
+
+/* file card */
+.file-card {
+  background: #fff;
+  border: 1px solid #dee2e6;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  transition: box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.file-card:hover {
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+
+.file-icon {
+  font-size: 2.25rem;
+  line-height: 1;
+}
+
+.file-name {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
